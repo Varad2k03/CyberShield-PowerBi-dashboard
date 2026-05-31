@@ -38,7 +38,8 @@ The dashboard is designed with a **dark SOC (Security Operations Center) theme**
 # 📊 Dashboard Preview
 
 <p align="center">
-  <img src="./Screenshot%202026-05-28%20142843.png" width="100%" alt="CyberShield Dashboard Preview"/>
+  <img width="1417" height="795" alt="image" src="https://github.com/user-attachments/assets/16248d28-88cc-4109-a2ef-271cf4dace11" />
+
 </p>
 
 ---
